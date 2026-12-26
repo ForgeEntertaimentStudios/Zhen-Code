@@ -1,0 +1,14 @@
+Zhen Code
+Copyright (C) 2026 Zhen Code contributors
+
+Original Zhen Code source in this repository is licensed under GNU AGPLv3;
+see LICENSE.
+
+No source files from AndroidHarness or OpenCode have been incorporated in this
+initial implementation. Both projects were reviewed as technical references
+and are MIT licensed by their respective authors. Their names and links in
+THIRD_PARTY_LICENSES.md do not imply endorsement.
+
+Third-party library license information and links are listed in
+THIRD_PARTY_LICENSES.md. The libraries are resolved as dependencies and are
+not relicensed by this notice.
